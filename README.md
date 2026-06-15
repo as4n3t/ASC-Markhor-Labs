@@ -1,52 +1,51 @@
-# ASC-Markhor-Labs
-Hands-on cybersecurity labs, ethical hacking practice, WAPT learning, OSINT research, and security testing notes by ASC MARKHOR.
-# ASC MARKHOR Labs
+# 🛡️ ASC MARKHOR | Cybersecurity Labs
 
-A practical cybersecurity learning repository focused on ethical hacking, web application security, reconnaissance, malware analysis, and security research.
+A hands-on cybersecurity research and practice repository focused on ethical hacking, web application security, OSINT, network analysis, and real-world security testing methodologies.
 
 ---
 
-## 🔥 About This Repository
+## 🔍 About This Project
 
-ASC MARKHOR Labs is designed for **hands-on cybersecurity practice** covering real-world attack and defense techniques in a safe and legal environment.
+ASC MARKHOR Labs is a structured cybersecurity practice environment designed to simulate real-world attack and defense scenarios in a controlled, legal, and ethical setup.
+
+It focuses on building practical skills in penetration testing, vulnerability analysis, and security research.
 
 ---
 
-## 📚 Topics Covered
+## 📚 Core Learning Areas
 
 * Web Application Penetration Testing (WAPT)
-* OWASP Top 10 Vulnerabilities
-* OSINT & Reconnaissance Techniques
-* Nmap Network Enumeration
-* Burp Suite Web Testing
-* Network Security Fundamentals
-* Linux Security Basics
-* Vulnerability Assessment
-* Malware Detection & Removal (Web Security)
+* OWASP Top 10 Security Risks
+* OSINT & Digital Reconnaissance
+* Network Scanning & Enumeration (Nmap)
+* Burp Suite Web Traffic Analysis
+* Linux Security & System Hardening
+* Vulnerability Assessment & Reporting
+* Malware Analysis (Web & Script-based threats)
 
 ---
 
-## 🎯 Purpose
+## 🎯 Objective
 
-This repository is created for:
+This repository is built for:
 
-* Cybersecurity learning and practice
-* Ethical hacking labs
-* Security awareness and education
-* Research documentation
-* Step-by-step lab walkthroughs
+* Practical cybersecurity skill development
+* Ethical hacking labs & simulations
+* Security research documentation
+* Vulnerability understanding through hands-on practice
+* Building real-world defensive security mindset
 
 ---
 
-## 📁 Lab Structure
+## 📁 Lab Architecture
 
 ```bash
 labs/
 ├── web-security/
 ├── reconnaissance/
 ├── osint/
-├── portswigger/
-├── tryhackme/
+├── burp-suite-labs/
+├── tryhackme-notes/
 ├── network-security/
 └── malware-analysis/
 ```
@@ -55,61 +54,65 @@ labs/
 
 ## 🛠️ Tools & Technologies
 
-* Nmap
-* Burp Suite
-* Wireshark
+* Nmap (Network Reconnaissance)
+* Burp Suite (Web Security Testing)
+* Wireshark (Packet Analysis)
 * Linux (Kali / Ubuntu)
 * OWASP Methodology
 * Git & GitHub
-* Malware Scanning Tools
+* VirusTotal (Malware Analysis)
+* OWASP ZAP (Security Scanning)
 
 ---
 
-## 🧪 Malware Removal & Web Security Testing
+## 🧪 Security Testing Methodology
 
-### 🔹 Manual Testing Methods
+### 🔹 Manual Analysis
 
-* Code Review (HTML, JS, PHP, backend scripts)
-* Browser DevTools (F12) analysis
-* Network request monitoring
-* Suspicious redirect detection
-* File upload inspection
-* URL & parameter analysis
-* Server log investigation
-
----
-
-### 🔹 Automated Security Tools
-
-* Sucuri SiteCheck – Online malware scanner
-* Wordfence – WordPress security firewall
-* MalCare – Automated malware removal
-* VirusTotal – Multi-engine scanning
-* Quttera – Website forensic analysis
-* SiteLock – Cloud security protection
-* ClamAV – Open-source antivirus engine
-* OWASP ZAP – Web vulnerability scanner
+* Source code inspection (HTML / JS / backend logic)
+* Browser DevTools analysis (F12)
+* HTTP request/response monitoring
+* Parameter manipulation testing
+* File upload security validation
+* URL & endpoint behavior analysis
+* Server log review (when available)
 
 ---
 
-### 🔹 Best Practice Approach
+### 🔹 Tool-Based Assessment
 
-* Combine manual + automated testing
-* Keep systems and plugins updated
-* Monitor server logs regularly
-* Perform scheduled security audits
-* Apply patches immediately
+* Nmap → Port & service enumeration
+* Burp Suite → Intercepting & modifying web traffic
+* OWASP ZAP → Automated vulnerability scanning
+* VirusTotal → File & URL reputation analysis
+* Sucuri / Wordfence → Web malware detection (WordPress environments)
 
 ---
 
-## 🌐 Community
+### 🔹 Security Approach
 
-ASC MARKHOR is a cybersecurity learning community focused on knowledge sharing, practical learning, and responsible security research.
+* Combine manual + automated testing techniques
+* Follow OWASP security guidelines
+* Maintain updated systems & dependencies
+* Perform regular vulnerability reviews
+* Focus on remediation, not just detection
+
+---
+
+## 🌐 Focus Philosophy
+
+ASC MARKHOR Labs promotes:
+
+* Ethical cybersecurity practice
+* Responsible security research
+* Continuous skill development
+* Defensive security mindset
+* Real-world applicability over theory
 
 ---
 
 ## ⚠️ Disclaimer
 
-This repository is strictly for **educational and authorized security testing purposes only**.
+All content in this repository is intended strictly for **educational and authorized security testing purposes only**.
 
-Any unauthorized or illegal activities are strictly discouraged and not supported
+Unauthorized testing, scanning, or access to systems without explicit permission is not supported or encouraged.
